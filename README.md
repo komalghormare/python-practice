@@ -18,5 +18,5 @@ I am learning Python from scratch with Apna College - Python Full Course.
 Practice Python daily and build small projects.
 
 ## ✨ Connect With Me
-- GitHub: komalghormare
+- GitHub: komal__ghormare
 - LinkedIn: https://www.linkedin.com/in/komalghormare/
